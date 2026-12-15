@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:stone_button",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "teclados_ratones:keycap",
+    "count": 4
+  }
+}

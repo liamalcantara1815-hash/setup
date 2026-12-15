@@ -1,0 +1,8 @@
+{
+  "itemGroup.teclados_ratones.main": "Teclados y Ratones",
+  "item.teclados_ratones.keycap": "Tecla",
+  "item.teclados_ratones.keyboard": "Teclado",
+  "item.teclados_ratones.mouse": "Ratón",
+  "block.teclados_ratones.keyboard_block": "Teclado (bloque)",
+  "block.teclados_ratones.mouse_block": "Ratón (bloque)"
+}

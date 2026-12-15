@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "teclados_ratones:keyboard",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "teclados_ratones:keyboard_block",
+    "count": 1
+  }
+}
