@@ -30,7 +30,7 @@ public final class ModBlocks {
 
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, TecladosRatones.id(name));
         Registry.register(BuiltInRegistries.ITEM, itemKey,
-                new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescription()));
+                new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix().setId(itemKey)));
         return block;
     }
 

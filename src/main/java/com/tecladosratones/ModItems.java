@@ -1,7 +1,7 @@
 package com.tecladosratones;
 
 import com.tecladosratones.item.ClickItem;
-import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -19,7 +19,7 @@ public final class ModItems {
     public static final CreativeModeTab TAB = Registry.register(
             BuiltInRegistries.CREATIVE_MODE_TAB,
             TecladosRatones.id("main"),
-            FabricItemGroup.builder()
+            FabricCreativeModeTab.builder()
                     .title(Component.translatable("itemGroup." + TecladosRatones.MOD_ID + ".main"))
                     .icon(() -> new ItemStack(KEYBOARD))
                     .displayItems((parameters, output) -> {
