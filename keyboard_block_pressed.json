@@ -1,0 +1,20 @@
+{
+  "textures": {
+    "all": "teclados_ratones:block/keyboard_block",
+    "particle": "teclados_ratones:block/keyboard_block"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 3],
+      "to": [16, 2, 13],
+      "faces": {
+        "north": { "uv": [0, 10, 16, 12], "texture": "#all" },
+        "south": { "uv": [0, 10, 16, 12], "texture": "#all" },
+        "east": { "uv": [0, 10, 10, 12], "texture": "#all" },
+        "west": { "uv": [0, 10, 10, 12], "texture": "#all" },
+        "up": { "uv": [0, 0, 16, 10], "texture": "#all" },
+        "down": { "uv": [0, 0, 16, 10], "texture": "#all" }
+      }
+    }
+  ]
+}

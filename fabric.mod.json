@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "teclados_ratones",
+  "version": "${version}",
+  "name": "Teclados y Ratones",
+  "description": "Teclados y ratones como ítems y bloques con clic: crafteables, decorativos y con salida de redstone.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "icon": "assets/teclados_ratones/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tecladosratones.TecladosRatones"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,powered=false": { "model": "teclados_ratones:block/mouse_block" },
+    "facing=east,powered=false": { "model": "teclados_ratones:block/mouse_block", "y": 90 },
+    "facing=south,powered=false": { "model": "teclados_ratones:block/mouse_block", "y": 180 },
+    "facing=west,powered=false": { "model": "teclados_ratones:block/mouse_block", "y": 270 },
+    "facing=north,powered=true": { "model": "teclados_ratones:block/mouse_block_pressed" },
+    "facing=east,powered=true": { "model": "teclados_ratones:block/mouse_block_pressed", "y": 90 },
+    "facing=south,powered=true": { "model": "teclados_ratones:block/mouse_block_pressed", "y": 180 },
+    "facing=west,powered=true": { "model": "teclados_ratones:block/mouse_block_pressed", "y": 270 }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "teclados_ratones:mouse",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "teclados_ratones:mouse_block",
+    "count": 1
+  }
+}

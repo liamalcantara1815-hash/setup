@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "K": "teclados_ratones:keycap",
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    " K ",
+    "IRI",
+    "III"
+  ],
+  "result": {
+    "id": "teclados_ratones:mouse",
+    "count": 1
+  }
+}
